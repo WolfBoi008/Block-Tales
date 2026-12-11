@@ -16,5 +16,219 @@
         "filler_traps": {
             "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage"
         }
+    },
+    "user": {
+        "_commented_out_option":{
+            "type": "Toggle",
+            "default": true
+        },
+        "_Example_Toggle":{
+            "description": [
+                "This is a Toggle",
+                "A simple boolean, aka True or False set the initial value with \"default\""
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Example Options"
+        },
+        "_Example_Choice":{
+            "type": "Choice",
+            "description": [
+                "This is a Choice",
+                "Let the user pick from a list of values",
+                "allow_custom_value let a player define their own text value",
+                "Currently the only use for Choice in Manual outside of hooks is the goal"
+            ],
+            "values": {
+                "start":0,
+                "test":1
+             },
+            "default": 0,
+            "allow_custom_value": false,
+            "group": "Example Options"
+        },
+        "_Example_Range":{
+            "type": "Range",
+            "description": [
+                "This is a Range",
+                "Allow the player to specify a value between 'start' and 'end'",
+                "if you include a \"values\" you can define the label for certain values",
+                "Currently the only use for Range in Manual outside of hooks is 'filler_trap'"
+            ],
+            "range_start": 0,
+            "default": 1,
+            "range_end": 10,
+            "values": {"example": 2},
+            "group": "Example Options"
+        },
+
+        "_DLC_enabled":{
+            "display_name": "DLC Enabled",
+            "description": "Is the Dlc enabled?",
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template"
+            ],
+            "default": true
+        },
+
+        "solo_mode": {
+            "display_name": "Solo Mode",
+            "description": [
+                "Enable Solo Mode, a mode where:",
+                "1. Additional Party Member Items are removed from the item pool.",
+                "2. Cards that are only beneficial in a party are removed from the item pool."
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+
+        "i_spy_logic": {
+            "display_name": "I Spy Logic",
+            "description": [
+                "Toggle if certain BUX Checks require the I Spy Card to obtain.",
+                "Recommended for those that have no idea where some of the more hidden BUX are."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+
+        "optional_bosses": {
+            "display_name": "Optional Bosses",
+            "description": [
+                "Toggle Items and Checks related to optional boss fights.",
+                "WARNING: Some of these bosses are very difficult, especially if you do them on your own. Enable at your own risk.",
+                "(17 Checks)"
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+
+        "shopsanity": {
+            "display_name": "Shopsanity",
+            "description": [
+                "Toggle Checks for checking out all of the items within each of the game's shops.",
+                "NOTICE: You do not have to actually buy every individual item in the shops to send their respective Checks.",
+                "(271 Checks)"
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+
+        "bux_shop": {
+            "display_name": "BUX Shop",
+            "description": [
+                "Enable Checks for the BUX Shop.",
+                "Also makes all of the BUX in the pool into Progression items, as the Shop expects you to have all of the BUX in the pool before buying any of the Checks (to prevent any potential logical breaks).",
+                "NOTICE: If your Goal is pre-Chapter 5 and Disable PostGoal Content is enabled, this will be forced to disabled.",
+                "Also, the BUX Shop in Chapter 5 is not part of the Manual, but will be added when later DEMOs release.",
+                "(20 Checks)"
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+
+        "levelsanity": {
+            "display_name": "Levelsanity",
+            "description": [
+                "Add Level Ups as Checks.",
+                "The Regions used for these are rough estimates on where you may level up.",
+                "They may be slightly altered as I continue to update the Manual.",
+                "(22 Checks)"
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+
+        "fishsanity": {
+            "display_name": "Fishsanity",
+            "description": [
+                "Add catching fish as Checks.",
+                "This also adds Worm as a Progression Consumable.",
+                "You must have the Worm Item to fish.",
+                "The fishing spot is located in the Meadows, in a room you normally go through.",
+                "If you've been there before, you can easily warp to that room at anytime.",
+                "(10 Checks)"
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+
+        "chatsanity": {
+            "display_name": "Chatsanity",
+            "description": [
+                "Add talking to NPCs as Checks.",
+                "WARNING: If you enable this, prepare for way too much Filler.",
+                "(741 Checks)"
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+
+        "cap": {
+            "display_name": "CAP",
+            "description": [
+                "As per Paragraph 4 of the CAP (Chatsanity Acknowledgement Pact), you must agree to the following to enable Chatsanity:",
+                "By signing this definitely real contract, you acknowledge the consequences of having the Option 'Chatsanity' turned on, especially when enabled with a non-early Goal.",
+                "Furthermore, you are aware of how many Checks and, by extension, how much Filler and/or Traps will be added to the pool for you as a result of this.",
+                "Please sign the contract by choosing I Agree below to confirm that this is truly what you want."
+            ],
+            "type": "Choice",
+            "values": {
+                "i_agree": 0,
+                "i_disagree": 1
+            },
+            "default": 1,
+            "allow_custom_value": false
+        },
+
+        "cutscenesanity": {
+            "display_name": "Cutscenesanity",
+            "description": [
+                "Enable viewing various cutscenes as Checks.",
+                "(135 Checks)"
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+
+        "the_pit": {
+            "display_name": "The Pit",
+            "description": [
+                "Adds each floor of the Pit as Checks.",
+                "Only enable if you don't mind potential in logic suffering.",
+                "(60 Checks)"
+            ],
+            "type": "Toggle",
+            "default": false
+        },
+
+        "disable_postgoal_content": {
+            "display_name": "Disable Post-Goal Content",
+            "description": [
+                "Remove Items and Checks that come after your selected Goal.",
+                "Recommended for Syncs especially, but could be used in Asyncs, too."
+            ],
+            "type": "Toggle",
+            "default": true
+        },
+
+        "soul_type": {
+            "display_name": "Soul Type",
+            "description": [
+                "How does your soul look on the inside?",
+                "This determines if you're going to be a nice person or a heartless person during your run.",
+                "For example, Pure expects you to save Accountant Jim with the Dynamite and save the townsfolk in Chapter 5, but Dark expects you to leave them there."
+            ],
+            "type": "Choice",
+            "values": {
+                "pure": 0,
+                "dark": 1
+            },
+            "default": 0,
+            "allow_custom_value": false
+        }
     }
 }

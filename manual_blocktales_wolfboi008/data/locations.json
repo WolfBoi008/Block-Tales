@@ -332,7 +332,7 @@
     "region": "Meadows",
     "category": [
       "Prologue",
-      "Meadows [1]",
+      "Meadows [2]",
       "Enemies"
     ],
     "requires": []
@@ -881,6 +881,7 @@
     "region": "Blackrock Castle",
     "category": [
       "Chapter 1",
+      "Blackrock Throne Room",
       "Chapters"
     ],
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
@@ -1405,7 +1406,7 @@
       "Rugged Rainforest [11]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Rocket Boots|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Rocket Boots|"
   },
   {
     "name": "Griefer",
@@ -1465,7 +1466,7 @@
       "Rugged Rainforest [18]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Rocket Boots|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Rocket Boots|"
   },
   {
     "name": "SP+ in Rainforest",
@@ -1725,7 +1726,7 @@
       "Sacred Hollow [3]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Rocket Boots| AND |Iron Sword|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Rocket Boots| AND |Iron Sword|"
   },
   {
     "name": "Watermelon on Fifth Floor",
@@ -1802,6 +1803,7 @@
     "region": "Sacred Hollow",
     "category": [
       "Chapter 2",
+      "The Venomshank",
       "Chapters"
     ],
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword|"
@@ -1843,7 +1845,7 @@
       "Spa Cart",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "BUX in Snax Shop",
@@ -1853,7 +1855,7 @@
       "Store Cart",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "BUX in Restroom",
@@ -1863,7 +1865,7 @@
       "Passenger Bath Room",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "Pie Next to Bloxy Cola Addict",
@@ -1943,7 +1945,7 @@
       "Cemetery [1]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "Defense Stick at Start of Scarytown",
@@ -2043,7 +2045,7 @@
       "Crypt Guest Room",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "BUX After Crypt",
@@ -2053,7 +2055,7 @@
       "Cemetery [3]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "Taco After Crypt",
@@ -2093,7 +2095,7 @@
       "Haunted Manor Courtyard [1]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Train Ticket|"
   },
   {
     "name": "Squatter",
@@ -2273,7 +2275,7 @@
       "Manor Walker Room",
       "Swords"
     ],
-    "requires": []
+    "requires": "|Hyperball| AND |Bounce|"
   },
   {
     "name": "Smiling Bear",
@@ -2360,7 +2362,7 @@
     "region": "Dream World",
     "category": [
       "Chapter 3",
-      "Isolation [1]",
+      "Avarice [2]",
       "Enemies"
     ],
     "requires": []
@@ -2473,7 +2475,7 @@
       "Manor Walker Room",
       "Swords"
     ],
-    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball|"
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball| AND |Bounce|"
   },
   {
     "name": "Chef's Shark Fin Soup After Hatred",
@@ -2483,16 +2485,17 @@
       "Manor Walker Room",
       "Freestanding Items"
     ],
-    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball|"
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball| AND |Bounce|"
   },
   {
     "name": "Chapter 3 Complete",
     "region": "Catacombs",
     "category": [
       "Chapter 3",
+      "Manor Walker Room",
       "Chapters"
     ],
-    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball|"
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball| AND |Bounce|"
   },
   {
     "name": "Beat Chapter 3",
@@ -2500,7 +2503,7 @@
     "category": [
       "Goal"
     ],
-    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball|",
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball| AND |Bounce|",
     "victory": true
   },
   {
@@ -2511,7 +2514,7 @@
       "Cave Hideout",
       "Cards"
     ],
-    "requires": "|Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Jeep Keys| AND |Rocket Boots| AND |Iron Sword| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball|"
+    "requires": "|Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Jeep Keys| AND |Rocket Boots| AND |Iron Sword| AND |Train Ticket| AND |Spider| AND |Dust| AND |Raw Turkey| AND |Ghost Potion| AND |Hyperball| AND |Bounce|"
   },
   {
     "name": "Bizville BUX in Library",
@@ -2521,7 +2524,7 @@
       "Library",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |Superball| AND |Wooden Sword| AND |Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |I Spy|) OR {YamlDisabled(i_spy_logic)})"
+    "requires": "({YamlEnabled(i_spy_logic)} AND |Superball| AND |Wooden Sword| AND |Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |I Spy|) OR {YamlDisabled(i_spy_logic)}"
   },
   {
     "name": "Bizville Iron Cafe BUX Behind Stage",
@@ -2531,7 +2534,7 @@
       "Iron Cafe",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |Superball| AND |Wooden Sword| AND |Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |I Spy|) OR {YamlDisabled(i_spy_logic)})"
+    "requires": "({YamlEnabled(i_spy_logic)} AND |Superball| AND |Wooden Sword| AND |Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |I Spy|) OR {YamlDisabled(i_spy_logic)}"
   },
   {
     "name": "Bizville BUX Outside Iron Cafe",
@@ -2551,7 +2554,7 @@
       "Bizville Job Center",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |Superball| AND |Wooden Sword| AND |Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |I Spy|) OR {YamlDisabled(i_spy_logic)})"
+    "requires": "({YamlEnabled(i_spy_logic)} AND |Superball| AND |Wooden Sword| AND |Ball| AND |Adventurer ID| AND |Bomb| AND |Dynamite| AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |I Spy|) OR {YamlDisabled(i_spy_logic)}"
   },
   {
     "name": "Call: Blackrock King",
@@ -2583,7 +2586,7 @@
       "Blackrock Treasure Room",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
     "name": "BUX in Room Before Cruel King",
@@ -2593,7 +2596,7 @@
       "Blackrock Stairs",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Blackrock Castle Key:2| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Blackrock Castle Key:3|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
     "name": "BUX Near Gulab Jamun",
@@ -2603,7 +2606,7 @@
       "Turitopulis Forest Entry",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Jeep Keys| AND |Rocket Boots| AND |Iron Sword|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Jeep Keys| AND |Rocket Boots| AND |Iron Sword|"
   },
   {
     "name": "Gulab Jamun After Ant Hill Past Vegetation",
@@ -5817,7 +5820,7 @@
     "requires": []
   },
   {
-    "name": "Greg",
+    "name": "Greg (Bizville)",
     "region": "Bizville",
     "category": [
       "Prologue",
@@ -7034,7 +7037,7 @@
       "Snowy Thicket [8]",
       "Chatsanity"
     ],
-    "requires": []
+    "requires": "|Bomb|"
   },
   {
     "name": "Dynamite Tutorial Cutscene",
@@ -7148,7 +7151,7 @@
     "requires": "|Blackrock Castle Key:1|"
   },
   {
-    "name": "Cxaxukluth",
+    "name": "Cxaxukluth (Blackrock Castle)",
     "region": "Blackrock Castle",
     "category": [
       "Chapter 1",
@@ -8108,7 +8111,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Samir",
+    "name": "Samir (Plainsport)",
     "region": "Plains",
     "category": [
       "Chapter 2",
@@ -8448,7 +8451,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Probiscis Monkey",
+    "name": "Proboscis Monkey",
     "region": "Plains",
     "category": [
       "Chapter 2",
@@ -8528,7 +8531,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Chicken 1",
+    "name": "Chicken 1 (Turitopulis)",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -8708,7 +8711,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Chicken 2",
+    "name": "Chicken 2 (Turitopulis)",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -8738,7 +8741,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Horse 1",
+    "name": "Horse 1 (Turitopulis)",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -8748,7 +8751,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Horse 2",
+    "name": "Horse 2 (Turitopulis)",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -8778,7 +8781,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Abyssa",
+    "name": "Abyasa",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -8858,7 +8861,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
-    "name": "Chicken 3",
+    "name": "Chicken 3 (Turitopulis)",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -8879,6 +8882,36 @@
   },
   {
     "name": "Deshad",
+    "region": "Turitopulis",
+    "category": [
+      "Chapter 2",
+      "Turitopulis",
+      "Chatsanity"
+    ],
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
+  },
+  {
+    "name": "Pig 1",
+    "region": "Turitopulis",
+    "category": [
+      "Chapter 2",
+      "Turitopulis",
+      "Chatsanity"
+    ],
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
+  },
+  {
+    "name": "Pig 2",
+    "region": "Turitopulis",
+    "category": [
+      "Chapter 2",
+      "Turitopulis",
+      "Chatsanity"
+    ],
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
+  },
+  {
+    "name": "Pig 3",
     "region": "Turitopulis",
     "category": [
       "Chapter 2",
@@ -9378,7 +9411,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Train Ticket|"
   },
   {
-    "name": "Fearchew",
+    "name": "Fearchew (Train)",
     "region": "Train",
     "category": [
       "Chapter 3",
@@ -10029,7 +10062,7 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Train Ticket|"
   },
   {
-    "name": "Jesterson",
+    "name": "Jesterson (Telamon's Manor)",
     "region": "Telamon's Manor",
     "category": [
       "Chapter 3",
@@ -11330,7 +11363,7 @@
     "requires": []
   },
   {
-    "name": "Spiky Devil",
+    "name": "Spiky Devil (Enemy)",
     "region": "Scorched Dunes",
     "category": [
       "Chapter 4",
@@ -12321,7 +12354,7 @@
       "Red Sun Temple [7]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Ancient Key:4| AND |Shovel|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Ancient Key:4| AND |Shovel|"
   },
   {
     "name": "Ancient Key After Ball Puzzle",
@@ -12538,7 +12571,17 @@
     "region": "Red Sun River",
     "category": [
       "Chapter 4",
-      "Mount Red Sun",
+      "The Firebrand",
+      "Bosses"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Pirate Spirit",
+    "region": "Red Sun River",
+    "category": [
+      "Chapter 4",
+      "The Firebrand",
       "Bosses"
     ],
     "requires": []
@@ -12548,7 +12591,7 @@
     "region": "Red Sun River",
     "category": [
       "Chapter 4",
-      "Mount Red Sun",
+      "The Firebrand",
       "Bosses"
     ],
     "requires": []
@@ -12558,7 +12601,7 @@
     "region": "Red Sun River",
     "category": [
       "Chapter 4",
-      "Mount Red Sun",
+      "The Firebrand",
       "Bosses"
     ],
     "requires": []
@@ -12568,7 +12611,7 @@
     "region": "Red Sun River",
     "category": [
       "Chapter 4",
-      "Mount Red Sun",
+      "The Firebrand",
       "Swords"
     ],
     "requires": []
@@ -12578,7 +12621,7 @@
     "region": "Red Sun River",
     "category": [
       "Chapter 4",
-      "Mount Red Sun",
+      "The Firebrand",
       "Chapters"
     ],
     "requires": []
@@ -12591,6 +12634,467 @@
     ],
     "requires": [],
     "victory": true
+  },
+  {
+    "name": "Fisherman Fred (again)",
+    "region": "Scorched Dunes",
+    "category": [
+      "Chapter 4",
+      "Outer Scorched Dunes [1]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Burnt Larry the Skeleton",
+    "region": "Scorched Dunes",
+    "category": [
+      "Chapter 4",
+      "Ancient Tomb [4]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Charred Jeremy the Skeleton",
+    "region": "Scorched Dunes",
+    "category": [
+      "Chapter 4",
+      "Ancient Tomb [7]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Camel with GIF",
+    "_comment": "I couldn't resist making this the one camel exception.",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Asenath, the Lone Knight",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Samir (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Pest",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Shakir",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Mahbub",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bahmum",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Rasheed",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ben",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Horse (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "D3M0N_K1NG",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Hisham",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Guy on Stilts",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Khayr",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jesterson (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cat (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cat 2 (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Yasir",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Skeleton (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Fazl",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Dina",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "EGYPTFAN29",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "White Noob",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cobra",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sneaky Merchant",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "The Shwingler",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Zuka (Shop Owner)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ahmed",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jamalia",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Basil",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Wealthy Merchant (Shop Owner)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Vermillion Village",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Spiky Devil (NPC)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "The Dunes Spot",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Abu Baba (Camel Shop Owner)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "The Dunes Spot",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Greg (Vermillion Village)",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Scorched Ruins (C2)",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jesse of the West",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Scorched Ruins (B2)",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sundance Kid",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 4",
+      "Scorched Ruins (B2)",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sleepy Pete",
+    "region": "Temple of the Red Sun",
+    "category": [
+      "Chapter 4",
+      "Red Sun Temple [3]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Medjed 1",
+    "region": "Temple of the Red Sun",
+    "category": [
+      "Chapter 4",
+      "Red Sun Temple [5] A",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Medjed 2",
+    "region": "Temple of the Red Sun",
+    "category": [
+      "Chapter 4",
+      "Red Sun Temple [6] B",
+      "Chatsanity"
+    ],
+    "requires": "|Ancient Key:2|"
+  },
+  {
+    "name": "Cxaxukluth (Red Sun Temple)",
+    "region": "Temple of the Red Sun",
+    "category": [
+      "Chapter 4",
+      "Red Sun Temple [6] B",
+      "Chatsanity"
+    ],
+    "requires": "|Ancient Key:2|"
+  },
+  {
+    "name": "Medjed 3",
+    "region": "Temple of the Red Sun",
+    "category": [
+      "Chapter 4",
+      "Red Sun Temple [7] B",
+      "Chatsanity"
+    ],
+    "requires": "|Ancient Key:3|"
+  },
+  {
+    "name": "Medjed 4",
+    "region": "Temple of the Red Sun",
+    "category": [
+      "Chapter 4",
+      "Red Sun Temple [7] C",
+      "Chatsanity"
+    ],
+    "requires": "|Ancient Key:4|"
+  },
+  {
+    "name": "Medjed 5",
+    "region": "Red Sun River",
+    "category": [
+      "Chapter 4",
+      "Red Sun River [6]",
+      "Chatsanity"
+    ],
+    "requires": []
   },
   {
     "name": "Finn McCool",
@@ -12994,7 +13498,7 @@
     "requires": []
   },
   {
-    "name": "The Magnificent",
+    "name": "Opticus the Magnificent",
     "region": "The Heights",
     "category": [
       "Chapter 5",
@@ -13051,7 +13555,7 @@
       "The Heights [7]",
       "BUX"
     ],
-    "requires": "(({YamlEnabled(i_spy_logic)} AND |I Spy|) OR {YamlDisabled(i_spy_logic)}) AND |Paintball Gun|"
+    "requires": "(|I Spy| OR {YamlDisabled(i_spy_logic)}) AND |Paintball Gun|"
   },
   {
     "name": "Chosen",
@@ -14404,15 +14908,6 @@
     "requires": "|Chapter 5 Completion|"
   },
   {
-    "name": "Beat Chapter 5",
-    "region": "Trinity",
-    "category": [
-      "Goal"
-    ],
-    "requires": "|Chapter 5 Completion|",
-    "victory": true
-  },
-  {
     "name": "Chapter 5 Complete",
     "region": "Trinity",
     "category": [
@@ -14423,12 +14918,663 @@
     "requires": "|Chapter 5 Completion|"
   },
   {
+    "name": "Beat Chapter 5",
+    "region": "Trinity",
+    "category": [
+      "Goal"
+    ],
+    "requires": "|Chapter 5 Completion|",
+    "victory": true
+  },
+  {
+    "name": "Calypso",
+    "region": "Vermillion Village",
+    "category": [
+      "Chapter 5",
+      "Pirate Camp",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Dutch the Pilot (Bizville)",
+    "region": "Bizville",
+    "category": [
+      "Chapter 5",
+      "West Bizville",
+      "Chatsanity"
+    ],
+    "requires": "|Chapter 4 Completion|"
+  },
+  {
+    "name": "Dutch the Pilot (Town on the Heights)",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Info Guy",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Brie",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Derleth",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jimbo",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Melinda",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bobby",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jerome",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jackie",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Hudson",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Donnie",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Strongfish91",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Stimpson",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Grunk Y.",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Nerissa",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Zach",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "June",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Mr. Freeze (Shop Owner)",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Business Zombie (Shop Owner)",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Waulp",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Long John Johnson the Third",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Dude",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "robERT",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bogan",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "Town on the Heights",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bling Boy McChing",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights Hotel [1]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Kerovee",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights Hotel [1]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Scritch",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights Hotel [1]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jenos",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights Hotel [3]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Billy",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights [2]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Harlem",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights [4]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jay",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights [6]",
+      "Chatsanity"
+    ],
+    "requires": "|Paintball Gun|"
+  },
+  {
+    "name": "Burkolt",
+    "region": "The Heights",
+    "category": [
+      "Chapter 5",
+      "The Heights [9]",
+      "Chatsanity"
+    ],
+    "requires": "|Paintball Gun|"
+  },
+  {
+    "name": "Lamorak (Shop Owner)",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity Outskirts",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cornelis",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity Outskirts",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Valor (Shop Owner)",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity Outskirts",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Uriel",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Tulzscha",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "NULL",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Octavius",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Ochto",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Meena",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Zhi",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Geoffrey VII",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Spaceman Sam (Shop Owner)",
+    "region": "Trinity",
+    "category": [
+      "Chapter 5",
+      "Trinity",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Horse (Redcliff)",
+    "region": "Redcliff",
+    "category": [
+      "Chapter 5",
+      "Redcliff [6]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Chicken (Redcliff)",
+    "region": "Redcliff",
+    "category": [
+      "Chapter 5",
+      "Redcliff [6]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bubble Frog 1",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Skies [9]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bubble Frog 2",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Skies [9]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bubble Frog 3",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bubble Frog 4",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "fih (Shop Owner)",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bubbly",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Bubbie",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Jake Junior",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Frogpoke",
+    "region": "Splintered Skies",
+    "category": [
+      "Chapter 5",
+      "Splintered Secret Room",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Carbone",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Isles [2]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sinclair",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Isles [3]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Cluemer (Astral Isles, Shop Owner)",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Restaurant",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Fearchew (Astral Isles)",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Restaurant",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sorrel",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Isles [5]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Wolvenwicks",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Isles [6]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Giove",
+    "region": "Astral Isles",
+    "category": [
+      "Chapter 5",
+      "Astral Isles [7]",
+      "Chatsanity"
+    ],
+    "requires": []
+  },
+  
+  {
     "name": "Gold Bar from Robur",
     "region": "Trinity",
     "category": [
       "Chapter 5",
       "Trinity Castle",
-      "Freestanding Items"
+      "Freestanding Items",
+      "Pure Soul"
     ],
     "requires": "|Chapter 5 Completion|"
   },

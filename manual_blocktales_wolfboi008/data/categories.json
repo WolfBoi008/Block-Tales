@@ -6,9 +6,6 @@
         "yaml_option": ["solo_mode"],
         "hidden": true
     },
-    "I Spy Logic": {
-        "yaml_option": ["i_spy_logic"]
-    },
     "Optional Bosses": {
         "yaml_option": ["optional_bosses"]
     },
@@ -18,9 +15,6 @@
     },
     "Bizville BUX Shop": {
         "yaml_option": ["bux_shop"]
-    },
-    "BUX Shop Hints": {
-        "yaml_option": ["bux_shop_hints"]
     },
     "Levelsanity": {
         "yaml_option": ["levelsanity"]
