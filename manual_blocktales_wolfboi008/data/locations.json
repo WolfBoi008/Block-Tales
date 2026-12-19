@@ -2152,7 +2152,7 @@
     "region": "Telamon's Manor",
     "category": [
       "Chapter 3",
-      "Hauned Manor Den",
+      "Haunted Manor Den",
       "Key Items"
     ],
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking| AND |Rocket Boots| AND |Iron Sword| AND |Train Ticket|"
@@ -8891,6 +8891,16 @@
     "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
   },
   {
+    "name": "Surya",
+    "region": "Turitopulis",
+    "category": [
+      "Chapter 2",
+      "Turitopulis",
+      "Chatsanity"
+    ],
+    "requires": "|Blackrock Castle Key:3| AND |Blackrock Diner Key| AND |Mysterious Bottle| AND |Shrinking|"
+  },
+  {
     "name": "Pig 1",
     "region": "Turitopulis",
     "category": [
@@ -13455,7 +13465,7 @@
       "The Heights [3]",
       "Freestanding Items"
     ],
-    "requires": "|Brigand's Sword|"
+    "requires": "|Paintball Gun| AND |Brigand's Sword|"
   },
   {
     "name": "Saved by Opticus Cutscene",
