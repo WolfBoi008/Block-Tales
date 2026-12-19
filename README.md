@@ -2,6 +2,7 @@
 
 ## Notes
 - This game is not yet finished, as it's still receiving new updates. Everything is subject to being balanced, changed, and more as the game is developed!
+- WARNING: If you plan to use Plando, **do NOT plando Superball, Ball, or Wooden Sword**. If you do, it overrides them intending to be in Sphere 1, meaning there's no guarantee you'll receieve all of them by the end of Sphere 1!
 
 ## Goal(s)
 - Beat the Game (all Chapters up to the latest version)
